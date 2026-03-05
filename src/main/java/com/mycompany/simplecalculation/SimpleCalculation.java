@@ -1,13 +1,13 @@
-/*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- */
 
 package com.mycompany.simplecalculation;
+/*
+ST10525054
+Cole Currin
+SimpleCalculation
+Im just doing this for funzies idek what im doing
+this project will do something i guess... :P
+*/
 
-/**
- *
- * @author lab_services_student
- */
 public class SimpleCalculation {
 
     public static void main(String[] args) {
